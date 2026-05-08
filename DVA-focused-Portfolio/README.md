@@ -1,17 +1,7 @@
-# DVA-Focused Portfolio
-
-Use this folder as a reminder for each student to convert the capstone into a portfolio-ready case study.
-
-## Portfolio Case Study Should Cover
-
-- Problem statement and stakeholder context
-- Dataset source and scope
-- Cleaning and transformation summary
-- KPI framework
-- 3-5 key insights
-- Tableau dashboard screenshots and link
-- Recommendations and expected impact
-
-## Suggested Deliverable
-
-Add a short write-up in your personal portfolio site, Notion page, or PDF case study with a link back to this repository.
+## Portfolio Link
+- [Priyanshu Tomar](https://priaynshu-dva.vercel.app/)
+- [Aditya Srivastava](https://aditya-1509.github.io/dva_portfolio/)
+- [Piyush](https://dva.piyushydv.com/)
+- [Anurag Kumar](https://portfolio-dva-five.vercel.app/)
+- [M.S. THEJAS](https://rad-kashata-a3c4e6.netlify.app/)
+- [Kushagra Maheshwari](https://kush11-m.github.io/DVA-Portfolio/)
